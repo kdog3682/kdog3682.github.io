@@ -24,6 +24,7 @@ Default to `public` unless told otherwise.
 
 ## Body
 
+- Fix spelling and grammar in pasted drafts, but keep the author's voice and flow: line breaks, rhythm, word choice and deliberate style (e.g. all-lowercase) stay. Correct, don't rewrite. Tell the user what changed.
 - Don't repeat the title as an `h1`; the layout renders it. Start sections at `##`.
 - Rendered with Tailwind typography (`prose`), so plain Markdown is enough.
 - Poetry: Markdown joins consecutive lines, so end each line of a stanza with two trailing spaces and separate stanzas with a blank line.

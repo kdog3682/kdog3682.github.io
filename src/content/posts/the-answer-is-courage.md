@@ -12,10 +12,10 @@ you really like her.
 she's so pretty.
 
 but a million obstacles stand between the two of you.  
-most of all, the feeling deep inside, that you're not good enough.
+most of all, the feeling deep inside that you're not good enough.
 
 not good enough for her?  
-what if everything you need to win her heart, already exists inside your smile?
+what if everything you need to win her heart already exists inside your smile?
 
 you can be more than what you currently are.  
 but it's so hard.  
@@ -30,7 +30,7 @@ the answer is courage.
 
 courage is the gift you earn for yourself.  
 you cannot buy it, take it, fake it, inherit it.  
-1 action, 1 decision, 1 day at a time, is the only way to earn it.
+1 action, 1 decision, 1 day at a time is the only way to earn it.
 
 what fills you with fear?  
 walk towards it.  
@@ -41,10 +41,10 @@ the thing you do not want to do.
 maybe that is the thing you should do.  
 +1 courage.
 
-two people coming together as one, is the hardest journey in the world.
+two people coming together as one is the hardest journey in the world.
 
 you are already good enough for her.  
-she can see things about you, which you cannot yet see.
+she can see things about you that you cannot yet see.
 
 become good enough, not for her, but for yourself.  
 become the man you are capable of becoming.
