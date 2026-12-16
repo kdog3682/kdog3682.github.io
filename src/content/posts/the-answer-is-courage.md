@@ -9,7 +9,7 @@ Whatever the problem is,
 the answer is courage.
 
 You really like her.  
-You feel peaceful around her.
+You feel so peaceful around her.
 
 But a million obstacles stand between the two of you.  
 Most of all, the feeling inside, that you're not good enough.
