@@ -6,6 +6,6 @@ import { getPublicPosts, toSummary } from "../../lib/posts"
 const posts = (await getPublicPosts()).map(toSummary)
 ---
 
-<Base title="lu — Kevin Lee">
+<Base title="Kevin Lee">
   <BlogIndex posts={posts} />
 </Base>
