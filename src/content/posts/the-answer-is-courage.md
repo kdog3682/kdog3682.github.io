@@ -1,60 +1,55 @@
 ---
-title: the answer is courage
+title: The Answer Is Courage
 date: 2026-12-16
-description: whatever the problem is, the answer is courage.
+description: Whatever the problem is, the answer is courage.
 visibility: public
 ---
 
-whatever the problem is,  
+Whatever the problem is,  
 the answer is courage.
 
-you really like her.  
-she's so pretty.
+You really like her.  
+She's so pretty.
 
-but a million obstacles stand between the two of you.  
-most of all, the feeling deep inside that you're not good enough.
+But a million obstacles stand between the two of you.  
+Most of all, the feeling inside, that you're not good enough.
 
-not good enough for her?  
-what if everything you need to win her heart already exists inside your smile?
+Not good enough for her?  
+Or not good enough for yourself?
 
-you can be more than what you currently are.  
-but it's so hard.  
-nearly impossible.
+You can be more than who you currently are.  
+But it's so hard.  
+Nearly impossible.
 
-the room has no windows.  
-everyone is alone.  
-where are the opportunities?  
-it's so easy to feel small.
+The room has no windows.  
+Everyone is alone.  
+Where are the opportunities?  
+It's so easy to feel small.
 
-the answer is courage.
+The answer is courage.
 
-courage is the gift you earn for yourself.  
-you cannot buy it, take it, fake it, inherit it.  
-1 action, 1 decision, 1 day at a time is the only way to earn it.
+Courage is the gift you earn for yourself.  
+You cannot buy it, take it, fake it, inherit it.  
+One action, one decision, one day at a time, is the only way to earn it.
 
-what fills you with fear?  
-walk towards it.  
-the obstacle is the way.  
+What fills you with fear?  
+Walk towards it.  
+Because the obstacle is the way.  
 +1 courage.
 
-the thing you do not want to do.  
-maybe that is the thing you should do.  
+The thing you do not want to do.  
+Maybe that is the thing you should do.  
 +1 courage.
 
-two people coming together as one is the hardest journey in the world.
+You are already good enough for her.  
+She can see things about you, which you cannot yet see.
 
-you are already good enough for her.  
-she can see things about you that you cannot yet see.
+Become good enough for yourself.  
+Begin the journey, of becoming the man you are capable of becoming.
 
-become good enough, not for her, but for yourself.  
-become the man you are capable of becoming.
+She will feel happy to see you fighting for your true self.  
+And so will you.
 
-she will be so happy to see your true self.  
-and so will you.
-
-what are you waiting for?  
-go let the world smash you.  
-and while you're at it,  
-ask her if she wants to hang out sometime.
-
+What are you waiting for?  
+Go let the world smash you.  
 +1 courage.
